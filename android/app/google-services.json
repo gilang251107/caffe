@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "984049188473",
+    "project_id": "myproject-d79ac",
+    "storage_bucket": "myproject-d79ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984049188473:android:9bb46bd93f0e2bfbfd1ea8",
+        "android_client_info": {
+          "package_name": "com.example.koneksi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK-qZoAbvvcu4s1DrowIUI99D3_hTg82M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
